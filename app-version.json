@@ -1,4 +1,4 @@
 {
   "ios": { "min_build": 19, "latest_build": 19 },
-  "android": { "min_build": 34, "latest_build": 34 }
+  "android": { "min_build": 35, "latest_build": 35 }
 }
